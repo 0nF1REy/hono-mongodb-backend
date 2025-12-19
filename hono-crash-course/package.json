@@ -1,10 +1,11 @@
 {
   "name": "hono-crash-course",
   "scripts": {
-    "dev": "bun run --hot src/learn.js"
+    "dev": "bun run --hot src/index.ts"
   },
   "dependencies": {
     "hono": "^4.11.1",
+    "mongoose": "^9.0.2",
     "uuid": "^13.0.0"
   },
   "devDependencies": {
